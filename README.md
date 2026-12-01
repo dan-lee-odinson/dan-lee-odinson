@@ -20,6 +20,8 @@ I direct multi-model AI workflows to do rigorous technical work, then publish it
 
 I scope rigorous technical work, verify it, ship it, and stand behind it. **Every claim below is checkable.**
 
+My portfolio site, **[danleeodinson.space](https://danleeodinson.space/)**, presents the same work as a mission portfolio, with a downloadable résumé.
+
 ---
 
 ## Operational track record
@@ -161,14 +163,20 @@ Thermodynamic bounds and mass-trade criteria for heat rejection in orbital data 
 
 ---
 
-### 📡 [Next Pass](https://chromewebstore.google.com/detail/next-pass/dffapmipddmkinnogkdkibjoellllhof) — shipped to the Chrome Web Store
-`JavaScript` · `Chrome Extension APIs` · `N2YO API` · published `v0.6.1`
+### 📡 [Next Pass](https://next-pass.app/) — shipped to the Chrome Web Store, Android app in development
+`JavaScript` · `Chrome Extension APIs` · `N2YO API` · `Launch Library 2` · current release `v7.2.0` · [website](https://next-pass.app/) · [Chrome Web Store](https://chromewebstore.google.com/detail/next-pass/dffapmipddmkinnogkdkibjoellllhof)
 
-A glanceable countdown to the next visible ISS pass. Pass predictions come from the **N2YO API** — N2YO propagates the orbit, not me. What I built is the client: a 6-hour cache, graceful degradation with no key / location / network, a background worker scheduling notifications ahead of bright passes, and one-click calendar export (Google Calendar or `.ics`).
+A glanceable countdown to the next visible pass, in the Chrome toolbar. Pass predictions come from the **N2YO API** — N2YO propagates the orbit, not me. What I built is the client: a 6-hour cache, graceful degradation with no key / location / network, a background worker scheduling notifications ahead of bright passes, and one-click calendar export (Google Calendar or `.ics`).
 
-Scoped, tested, and launched by me — including the parts no agent can do: developer account, store submission, public listing, and standing behind it when it breaks. Launched to r/ISS and r/amateursatellites; an SDR operator flagged that several roadmap satellites (NOAA weather sats) are decommissioned and recommended the still-operational Meteor-M series instead. Roadmap updated.
+**Version 7 took it from one station to four satellites, and added two tabs.** It follows the ISS, China's Tiangong station, Hubble or the Meteor-M N2-4 weather satellite. The RADIO tab lists live online receivers already tuned to the ISS, and since 7.2.0 it alerts you when the station comes into range of one you picked. The LAUNCH tab counts down to the next rocket launch.
 
-`API integration` · `caching` · `graceful degradation` · `shipped product`
+Scoped, tested, and launched by me — including the parts no agent can do: developer account, store submission, public listing, and standing behind it when it breaks. Launched to r/ISS and r/amateursatellites; an SDR operator flagged that several roadmap satellites (NOAA weather sats) are decommissioned and recommended the still-operational Meteor-M series instead. Meteor-M N2-4 shipped as a followable satellite in 7.0.0.
+
+Its own site, [next-pass.app](https://next-pass.app/), carries the features, setup, changelog and privacy policy under my developer name, **Ad Astra Simul**. **An Android app is in development**, with sign-ups open on the site for a limited beta.
+
+<sub>Pass data from N2YO; launch data from The Space Devs' Launch Library 2; receivers from SatNOGS and WebSDR operators. Independent project, not affiliated with or endorsed by NASA.</sub>
+
+`API integration` · `caching` · `graceful degradation` · `live data` · `shipped product`
 
 ---
 
@@ -284,7 +292,7 @@ Also: [**Coworking with Claude**](https://github.com/dan-lee-odinson/coworking-w
 | | |
 |---|---|
 | 🎓 **A.A. Liberal Studies** | **Columbia College** — Sonora, CA · **2003** *(conferred)* |
-| 🛰️ **B.S. Space Studies** | **Everglades University** — Boca Raton, FL · *in progress*<br><sub>Began April 2026 · **42 of 120 credits, 4.0 GPA, Dean's List** · estimated completion **Spring 2029**. Current: CGS 1060C Introduction to Computers. Upcoming: Principles of Management, Introduction to Space Studies, Space Policy and International Law.</sub> |
+| 🛰️ **B.S. Space Studies** | **Everglades University** — Boca Raton, FL · *in progress*<br><sub>Began April 2026 · **45 of 120 credits, 4.0 GPA, Dean's List** · estimated completion **Spring 2029**. Current: MAN 1021 Principles of Management. Upcoming: Introduction to Space Studies, Space Policy and International Law, Statistics.</sub> |
 
 **Completed training**
 
@@ -295,10 +303,12 @@ Also: [**Coworking with Claude**](https://github.com/dan-lee-odinson/coworking-w
 | 🛰️ **NASA ARSET — Fundamentals of Remote Sensing** | Certificate of completion, **5 September 2026** · NASA's certificate records participation in the training · [verify](https://arset.unhosting.site/admin/tool/certificate/index.php?code=9021682462DL) |
 | ⚙️ **UNSW Sydney — Introduction to Systems Engineering** | Course certificate, **19 September 2026** · nine modules, Capability Systems Centre · [verify](https://coursera.org/verify/1E1AKF5U7UCB) |
 | 🔬 **NASA Open Science Essentials** | Certificate of achievement, **19 September 2026** · NASA Science Mission Directorate · [verify](https://www.credly.com/badges/c23746a7-7418-465a-a836-3626943b83c0) |
+| 🔬 **NASA Open Science 101** | Certificate of achievement, **1 December 2026** · NASA Science Mission Directorate · [verify](https://www.credly.com/badges/c94e6d19-aa68-4561-ba40-c27188df0d52/public_url) |
 | 🗄️ **HackerRank SQL (Advanced)** | Certificate of accomplishment **22 September 2026** · 3 Tests - Basic, Intermediate, Advanced SQL knowledge · [verify](https://www.hackerrank.com/certificates/df0b0adfe14a) |
 | ☁️ **AWS Cloud Practitioner Essentials** | Completion certificate **22 September 2026** · 13 hour self-paced course modules |
+| 🛡️ **Cisco Networking Academy — Introduction to Cybersecurity** | Certificate of course completion, **1 December 2026** · student-level credential, earned on a passed final exam · [verify](https://www.credly.com/badges/98aba7ed-0672-4f14-a2de-87bd523c81c1/public_url) |
 
-**In progress:** NASA *Open Science 101* · Elements of AI, *Introduction to AI*
+**In progress:** Lean Six Sigma Green Belt certification, *Six Sigma Global Institute* · Elements of AI, *Introduction to AI*
 
 **Professional memberships:** AIAA *(student)* · IEEE *(student; Robotics & Automation Society, Aerospace & Electronic Systems Society)* · INCOSE *(student)* · National Space Club Florida Committee *(student)* · The Planetary Society
 
