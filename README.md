@@ -164,7 +164,7 @@ Thermodynamic bounds and mass-trade criteria for heat rejection in orbital data 
 ---
 
 ### 📡 [Next Pass](https://next-pass.app/) — shipped to the Chrome Web Store, Android app in development
-`JavaScript` · `Chrome Extension APIs` · `N2YO API` · `Launch Library 2` · current release `v7.2.0` · [website](https://next-pass.app/) · [Chrome Web Store](https://chromewebstore.google.com/detail/next-pass/dffapmipddmkinnogkdkibjoellllhof)
+`JavaScript` · `Chrome Extension APIs` · `N2YO API` · `Launch Library 2` · current release `v7.2.0` · [website](https://next-pass.app/) · [Chrome Web Store](https://chromewebstore.google.com/detail/next-pass/dffapmipddmkinnogkdkibjoellllhof) · [source](https://github.com/dan-lee-odinson/next-pass)
 
 A glanceable countdown to the next visible pass, in the Chrome toolbar. Pass predictions come from the **N2YO API** — N2YO propagates the orbit, not me. What I built is the client: a 6-hour cache, graceful degradation with no key / location / network, a background worker scheduling notifications ahead of bright passes, and one-click calendar export (Google Calendar or `.ics`).
 
@@ -172,7 +172,7 @@ A glanceable countdown to the next visible pass, in the Chrome toolbar. Pass pre
 
 Scoped, tested, and launched by me — including the parts no agent can do: developer account, store submission, public listing, and standing behind it when it breaks. Launched to r/ISS and r/amateursatellites; an SDR operator flagged that several roadmap satellites (NOAA weather sats) are decommissioned and recommended the still-operational Meteor-M series instead. Meteor-M N2-4 shipped as a followable satellite in 7.0.0.
 
-Its own site, [next-pass.app](https://next-pass.app/), carries the features, setup, changelog and privacy policy under my developer name, **Ad Astra Simul**. **An Android app is in development**, with sign-ups open on the site for a limited beta.
+Its own site, [next-pass.app](https://next-pass.app/), carries the features, setup, changelog and privacy policy under my developer name, **Ad Astra Simul**. **An Android app is in development**, with sign-ups open on the site for a limited beta. The source for the extension and the app is public at [dan-lee-odinson/next-pass](https://github.com/dan-lee-odinson/next-pass), under the PolyForm Noncommercial licence.
 
 <sub>Pass data from N2YO; launch data from The Space Devs' Launch Library 2; receivers from SatNOGS and WebSDR operators. Independent project, not affiliated with or endorsed by NASA.</sub>
 
